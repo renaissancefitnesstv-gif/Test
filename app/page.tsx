@@ -68,6 +68,9 @@ export default function Home() {
               <div className="truncate text-[10px] uppercase tracking-[0.22em] text-stone-400 md:text-xs md:tracking-[0.25em]">
                 Reliable People. Remarkable Spaces.
               </div>
+              <div className="mt-0.5 truncate text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D4AF37] md:text-xs">
+                Licence RBQ 5871-8404-01
+              </div>
             </div>
           </div>
 
@@ -123,6 +126,34 @@ export default function Home() {
                 Precision-built residential and commercial construction with
                 direct communication from first call to final walkthrough.
               </p>
+
+              <div className="mt-6 inline-flex items-center gap-4 rounded-2xl border border-[#D4AF37]/50 bg-black/60 px-5 py-4 shadow-xl backdrop-blur">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  className="h-9 w-9 shrink-0 text-[#D4AF37]"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+                <div>
+                  <div className="text-[10px] uppercase tracking-[0.25em] text-stone-400 sm:text-xs">
+                    Entrepreneur licencié RBQ · Licensed Contractor
+                  </div>
+                  <div className="mt-1 text-lg font-semibold tracking-wide text-white sm:text-xl">
+                    Licence RBQ :{" "}
+                    <span className="text-[#D4AF37]">5871-8404-01</span>
+                  </div>
+                  <div className="mt-1 text-[11px] text-stone-400 sm:text-xs">
+                    Régie du bâtiment du Québec
+                  </div>
+                </div>
+              </div>
 
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <a
@@ -623,6 +654,31 @@ export default function Home() {
           </div>
         </section>
       </main>
+
+      <footer className="border-t border-white/10 bg-black">
+        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 pb-24 pt-10 text-sm text-stone-400 md:flex-row md:items-center md:justify-between md:px-6">
+          <div>
+            <div className="font-semibold text-white">
+              MHZ Construction Group
+            </div>
+            <div className="mt-1">
+              Licence RBQ :{" "}
+              <span className="font-semibold text-[#D4AF37]">
+                5871-8404-01
+              </span>{" "}
+              · Entrepreneur licencié
+            </div>
+          </div>
+          <div className="md:text-right">
+            <a href="tel:5149288466" className="hover:text-white">
+              (514) 928-8466
+            </a>
+            <div className="mt-1">
+              © {new Date().getFullYear()} MHZ Construction Group
+            </div>
+          </div>
+        </div>
+      </footer>
 
       <a
         href="tel:5149288466"
